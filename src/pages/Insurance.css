@@ -79,9 +79,9 @@
 /* AI Analysis Card */
 .ai-analysis-card {
   background: linear-gradient(135deg, #006B6B 0%, #008B8B 100%);
-  border-radius: 20px;
-  padding: 24px;
-  margin-bottom: 24px;
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 16px;
   color: #FFFFFF;
 }
 
@@ -89,7 +89,7 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 20px;
+  margin-bottom: 12px;
 }
 
 .ai-badge {
@@ -110,7 +110,7 @@
 }
 
 .score-value {
-  font-size: 28px;
+  font-size: 24px;
   font-weight: 800;
   line-height: 1;
 }
@@ -156,12 +156,12 @@
 
 /* AI Summary */
 .ai-summary {
-  margin-bottom: 20px;
+  margin-bottom: 12px;
 }
 
 .ai-summary p {
-  font-size: 15px;
-  line-height: 1.6;
+  font-size: 13px;
+  line-height: 1.5;
   opacity: 0.95;
 }
 
@@ -169,8 +169,9 @@
 .ai-highlights {
   display: flex;
   flex-direction: column;
-  gap: 10px;
-  margin-bottom: 20px;
+  gap: 8px;
+  margin-bottom: 12px;
+  margin-top: 12px;
 }
 
 .highlight-item {
@@ -225,11 +226,12 @@
 /* AI Recommendation */
 .ai-recommendation {
   display: flex;
-  gap: 12px;
-  padding: 16px;
+  gap: 10px;
+  padding: 12px;
   background: rgba(255, 255, 255, 0.12);
-  border-radius: 12px;
-  margin-bottom: 16px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  margin-top: 12px;
 }
 
 .ai-recommendation svg {
@@ -245,25 +247,57 @@
 
 .view-analysis-btn {
   width: 100%;
-  padding: 12px;
+  padding: 10px;
   background: rgba(255, 255, 255, 0.15);
   border: none;
-  border-radius: 10px;
+  border-radius: 8px;
   color: #FFFFFF;
-  font-size: 13px;
+  font-size: 12px;
   font-weight: 600;
   cursor: pointer;
   transition: background 0.2s;
+  margin-top: 8px;
 }
 
 .view-analysis-btn:hover {
   background: rgba(255, 255, 255, 0.25);
 }
 
+.show-more-insurances-btn {
+  width: 100%;
+  padding: 14px;
+  background: var(--surface-card);
+  border: 2px dashed rgba(0, 107, 107, 0.2);
+  border-radius: 12px;
+  color: #006B6B;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.show-more-insurances-btn:hover {
+  background: rgba(0, 107, 107, 0.05);
+  border-color: rgba(0, 107, 107, 0.3);
+}
+
+.show-more-insurances-btn svg {
+  transition: transform 0.2s;
+}
+
+.show-more-insurances-btn:hover svg {
+  transform: translateX(2px);
+}
+
 /* Full Analysis */
 .full-analysis {
-  margin-top: 16px;
-  padding-top: 16px;
+  margin-top: 12px;
+  padding-top: 12px;
   border-top: 1px solid rgba(255, 255, 255, 0.15);
 }
 

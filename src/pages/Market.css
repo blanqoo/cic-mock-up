@@ -5,15 +5,15 @@
 }
 
 .market-content {
-  padding: 0 20px 24px;
+  padding: 0 16px 20px;
   width: 100%;
   box-sizing: border-box;
 }
 
 /* Barre de recherche */
 .search-bar-wrapper {
-  margin-top: 16px;
-  margin-bottom: 20px;
+  margin-top: 12px;
+  margin-bottom: 14px;
   transition: all 0.3s ease;
 }
 
@@ -26,10 +26,10 @@
   background: var(--surface-card);
   border: 2px solid var(--surface-muted);
   border-radius: var(--radius-md);
-  padding: 14px 16px;
+  padding: 10px 12px;
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
   transition: all 0.2s ease;
 }
 
@@ -92,10 +92,10 @@
 .market-tabs {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 6px;
-  margin-bottom: 20px;
+  gap: 4px;
+  margin-bottom: 14px;
   background: var(--surface-muted);
-  padding: 6px;
+  padding: 4px;
   border-radius: var(--radius-md);
 }
 
@@ -103,12 +103,12 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 6px;
-  padding: 12px 8px;
+  gap: 4px;
+  padding: 8px 6px;
   border: none;
   background: transparent;
   color: var(--text-muted);
-  font-size: 12px;
+  font-size: 11px;
   font-weight: 600;
   border-radius: var(--radius-sm);
   cursor: pointer;
@@ -132,12 +132,12 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 16px;
+  margin-bottom: 12px;
   padding: 0 4px;
 }
 
 .section-header-market h3 {
-  font-size: 18px;
+  font-size: 16px;
   font-weight: 700;
   color: var(--text-primary);
 }
@@ -154,7 +154,7 @@
 .stocks-list {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 8px;
 }
 
 /* Portefeuille vide */
@@ -1112,44 +1112,44 @@
 /* Portfolio Unifié */
 .portfolio-unified {
   background: linear-gradient(135deg, #006B6B 0%, #008B8B 100%);
-  border-radius: var(--radius-lg);
-  padding: 20px;
-  margin-bottom: 24px;
+  border-radius: var(--radius-md);
+  padding: 14px;
+  margin-bottom: 16px;
   box-shadow: 0 8px 24px rgba(0, 107, 107, 0.25);
 }
 
 .portfolio-total {
-  margin-bottom: 16px;
+  margin-bottom: 12px;
 }
 
 .portfolio-total-header {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 6px;
   color: rgba(255, 255, 255, 0.8);
-  font-size: 13px;
+  font-size: 11px;
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.5px;
-  margin-bottom: 8px;
+  margin-bottom: 6px;
 }
 
 .portfolio-total-value {
-  font-size: 32px;
+  font-size: 24px;
   font-weight: 800;
   color: #FFFFFF;
-  letter-spacing: -1px;
-  margin-bottom: 8px;
+  letter-spacing: -0.5px;
+  margin-bottom: 6px;
 }
 
 .portfolio-total-change {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  font-size: 14px;
+  gap: 4px;
+  font-size: 12px;
   font-weight: 600;
-  padding: 6px 12px;
-  border-radius: 8px;
+  padding: 4px 10px;
+  border-radius: 6px;
 }
 
 .portfolio-total-change.positive {
@@ -1165,7 +1165,7 @@
 .portfolio-separator {
   height: 1px;
   background: rgba(255, 255, 255, 0.15);
-  margin: 16px 0;
+  margin: 10px 0;
 }
 
 /* Account Rows */
@@ -1173,10 +1173,10 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 12px 14px;
+  padding: 10px 12px;
   background: rgba(255, 255, 255, 0.1);
-  border-radius: 12px;
-  margin-bottom: 8px;
+  border-radius: 10px;
+  margin-bottom: 6px;
   cursor: pointer;
   transition: all 0.2s ease;
 }
@@ -1196,20 +1196,21 @@
 .account-row-left {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
 }
 
 .account-row-name {
-  font-size: 15px;
+  font-size: 13px;
   font-weight: 700;
   color: #FFFFFF;
+  white-space: nowrap;
 }
 
 .account-row-change {
-  font-size: 12px;
+  font-size: 11px;
   font-weight: 600;
-  padding: 3px 8px;
-  border-radius: 6px;
+  padding: 2px 6px;
+  border-radius: 5px;
 }
 
 .account-row-change.positive {
@@ -1225,7 +1226,7 @@
 .account-row-right {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 8px;
 }
 
 .account-row-values {
@@ -1234,14 +1235,14 @@
 
 .account-row-total {
   display: block;
-  font-size: 15px;
+  font-size: 13px;
   font-weight: 700;
   color: #FFFFFF;
 }
 
 .account-row-liquidity {
   display: block;
-  font-size: 12px;
+  font-size: 11px;
   color: rgba(255, 255, 255, 0.7);
   font-weight: 500;
 }

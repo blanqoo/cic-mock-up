@@ -289,30 +289,6 @@ const Insurance = () => {
                 <p>{aiAnalysis.summary}</p>
               </div>
 
-              <div className="ai-highlights">
-                {aiAnalysis.highlights.map((item, idx) => (
-                  <div key={idx} className={`highlight-item ${item.status}`}>
-                    <div className="highlight-icon">
-                      <item.icon size={18} />
-                    </div>
-                    <div className="highlight-info">
-                      <span className="highlight-title">{item.title}</span>
-                      <span className="highlight-detail">{item.detail}</span>
-                    </div>
-                    {item.status === 'success' ? (
-                      <Check size={18} className="highlight-status success" />
-                    ) : (
-                      <AlertTriangle size={18} className="highlight-status warning" />
-                    )}
-                  </div>
-                ))}
-              </div>
-
-              <div className="ai-recommendation">
-                <TrendingUp size={18} />
-                <p>{aiAnalysis.recommendation}</p>
-              </div>
-
               <button 
                 className="view-analysis-btn"
                 onClick={() => setShowFullAnalysis(!showFullAnalysis)}
@@ -321,35 +297,61 @@ const Insurance = () => {
               </button>
 
               {showFullAnalysis && (
-                <div className="full-analysis">
-                  <h4>Votre profil CIC</h4>
-                  <div className="profile-grid">
-                    <div className="profile-item">
-                      <User size={16} />
-                      <span>{userProfile.age} ans • {userProfile.situation}</span>
-                    </div>
-                    <div className="profile-item">
-                      <Baby size={16} />
-                      <span>{userProfile.children} enfants</span>
-                    </div>
-                    <div className="profile-item">
-                      <Briefcase size={16} />
-                      <span>{userProfile.profession}</span>
-                    </div>
-                    <div className="profile-item">
-                      <MapPin size={16} />
-                      <span>{userProfile.city}</span>
-                    </div>
-                    <div className="profile-item">
-                      <Home size={16} />
-                      <span>Propriétaire</span>
-                    </div>
-                    <div className="profile-item">
-                      <Car size={16} />
-                      <span>{userProfile.vehicleType}</span>
+                <>
+                  <div className="ai-highlights">
+                    {aiAnalysis.highlights.map((item, idx) => (
+                      <div key={idx} className={`highlight-item ${item.status}`}>
+                        <div className="highlight-icon">
+                          <item.icon size={18} />
+                        </div>
+                        <div className="highlight-info">
+                          <span className="highlight-title">{item.title}</span>
+                          <span className="highlight-detail">{item.detail}</span>
+                        </div>
+                        {item.status === 'success' ? (
+                          <Check size={18} className="highlight-status success" />
+                        ) : (
+                          <AlertTriangle size={18} className="highlight-status warning" />
+                        )}
+                      </div>
+                    ))}
+                  </div>
+
+                  <div className="ai-recommendation">
+                    <TrendingUp size={18} />
+                    <p>{aiAnalysis.recommendation}</p>
+                  </div>
+
+                  <div className="full-analysis">
+                    <h4>Votre profil CIC</h4>
+                    <div className="profile-grid">
+                      <div className="profile-item">
+                        <User size={16} />
+                        <span>{userProfile.age} ans • {userProfile.situation}</span>
+                      </div>
+                      <div className="profile-item">
+                        <Baby size={16} />
+                        <span>{userProfile.children} enfants</span>
+                      </div>
+                      <div className="profile-item">
+                        <Briefcase size={16} />
+                        <span>{userProfile.profession}</span>
+                      </div>
+                      <div className="profile-item">
+                        <MapPin size={16} />
+                        <span>{userProfile.city}</span>
+                      </div>
+                      <div className="profile-item">
+                        <Home size={16} />
+                        <span>Propriétaire</span>
+                      </div>
+                      <div className="profile-item">
+                        <Car size={16} />
+                        <span>{userProfile.vehicleType}</span>
+                      </div>
                     </div>
                   </div>
-                </div>
+                </>
               )}
             </>
           )}

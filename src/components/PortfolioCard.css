@@ -1,10 +1,10 @@
 .portfolio-card {
   position: relative;
-  border-radius: var(--radius-xl);
-  padding: 28px 24px;
-  margin-bottom: 24px;
+  border-radius: var(--radius-lg);
+  padding: 18px 16px;
+  margin-bottom: 16px;
   overflow: hidden;
-  min-height: 180px;
+  min-height: 140px;
   box-shadow: var(--shadow-lg);
 }
 
@@ -31,7 +31,7 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 16px;
+  margin-bottom: 12px;
 }
 
 .portfolio-label-wrapper {
@@ -66,21 +66,21 @@
   display: flex;
   align-items: flex-start;
   gap: 4px;
-  margin-bottom: 20px;
+  margin-bottom: 12px;
 }
 
 .portfolio-currency {
-  font-size: 24px;
+  font-size: 18px;
   font-weight: 700;
   color: rgba(255, 255, 255, 0.7);
-  margin-top: 8px;
+  margin-top: 6px;
 }
 
 .portfolio-value {
-  font-size: 44px;
+  font-size: 32px;
   font-weight: 800;
   color: #FFFFFF;
-  letter-spacing: -2px;
+  letter-spacing: -1.5px;
   line-height: 1;
   text-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
 }

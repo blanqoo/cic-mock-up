@@ -6,7 +6,7 @@ import {
   TrendingUp, TrendingDown, Wallet, Plus, CreditCard, ArrowRightLeft, X, ChevronRight, 
   Smartphone, PieChart as PieChartIcon, Shield, ArrowDownLeft, ArrowUpRight, 
   ShoppingBag, Coffee, Car, Home, Phone, Zap, Send, Download, FileText, Calendar,
-  Building2, Percent
+  Building2, Percent, BookOpen, Leaf, Sprout
 } from 'lucide-react'
 import './AccountDetail.css'
 
@@ -112,7 +112,7 @@ const AccountDetail = () => {
       ceilingMax: 22950,
       interestYTD: 344.25,
       lastDeposit: '15/01/2024',
-      icon: '🅰️'
+      icon: BookOpen
     },
     'ldds': {
       name: 'LDDS',
@@ -123,7 +123,7 @@ const AccountDetail = () => {
       ceilingMax: 12000,
       interestYTD: 180.00,
       lastDeposit: '10/12/2023',
-      icon: '🌱'
+      icon: Leaf
     },
     'pel': {
       name: 'PEL',
@@ -135,7 +135,7 @@ const AccountDetail = () => {
       interestYTD: 398.47,
       lastDeposit: '05/02/2024',
       openDate: '15/03/2020',
-      icon: '🏠'
+      icon: Building2
     }
   }
 
@@ -146,7 +146,7 @@ const AccountDetail = () => {
     'pret-immo': {
       name: 'Prêt Immobilier',
       fullName: 'Prêt Immobilier à Taux Fixe',
-      icon: '🏠',
+      icon: Building2,
       totalAmount: 180000,
       remainingAmount: 145230.50,
       monthlyPayment: 892.50,
@@ -168,7 +168,7 @@ const AccountDetail = () => {
     'pret-auto': {
       name: 'Prêt Auto',
       fullName: 'Prêt Automobile Personnel',
-      icon: '🚗',
+      icon: Car,
       totalAmount: 15000,
       remainingAmount: 8450.00,
       monthlyPayment: 285.00,
@@ -608,7 +608,7 @@ const AccountDetail = () => {
           {/* Header */}
           <div className="account-detail-header">
             <div className="account-detail-icon savings-icon">
-              <span className="savings-emoji">{data.icon}</span>
+              <data.icon size={28} />
             </div>
             <div className="account-detail-info">
               <h1>{data.name}</h1>
@@ -725,7 +725,7 @@ const AccountDetail = () => {
           {/* Header */}
           <div className="account-detail-header">
             <div className="account-detail-icon credit-icon">
-              <span className="credit-emoji">{data.icon}</span>
+              <data.icon size={28} />
             </div>
             <div className="account-detail-info">
               <h1>{data.name}</h1>

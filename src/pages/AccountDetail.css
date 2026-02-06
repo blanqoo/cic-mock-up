@@ -6,7 +6,7 @@
 }
 
 .account-detail-content {
-  padding: 16px 20px 24px;
+  padding: 12px 16px 20px;
   width: 100%;
   box-sizing: border-box;
 }
@@ -15,13 +15,13 @@
 .account-detail-header {
   display: flex;
   align-items: center;
-  gap: 16px;
-  margin-bottom: 20px;
+  gap: 12px;
+  margin-bottom: 14px;
 }
 
 .account-detail-icon {
-  width: 56px;
-  height: 56px;
+  width: 44px;
+  height: 44px;
   border-radius: var(--radius-md);
   background: linear-gradient(135deg, #006B6B 0%, #008B8B 100%);
   display: flex;
@@ -38,13 +38,13 @@
   background: linear-gradient(135deg, #E17055 0%, #FF8A5B 100%);
 }
 
-.savings-emoji,
-.credit-emoji {
-  font-size: 28px;
+.account-detail-icon svg {
+  color: #FFFFFF;
+  stroke-width: 2.5;
 }
 
 .account-detail-info h1 {
-  font-size: 24px;
+  font-size: 20px;
   font-weight: 800;
   color: var(--text-primary);
   margin-bottom: 4px;
@@ -61,8 +61,8 @@
   background: var(--surface-card);
   border: 1px solid rgba(0, 107, 107, 0.12);
   border-radius: var(--radius-lg);
-  padding: 20px;
-  margin-bottom: 20px;
+  padding: 14px;
+  margin-bottom: 14px;
   box-shadow: var(--shadow-sm);
 }
 

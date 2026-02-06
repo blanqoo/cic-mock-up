@@ -537,14 +537,14 @@ const Market = () => {
                   {/* Total Portefeuille */}
                   <div className="portfolio-total">
                     <div className="portfolio-total-header">
-                      <Briefcase size={18} />
+                      <Briefcase size={14} />
                       <span>Portefeuille Total</span>
                     </div>
                     <div className="portfolio-total-value">
                       {portfolioValue.toLocaleString('fr-FR', { minimumFractionDigits: 2 })}€
                     </div>
                     <div className={`portfolio-total-change ${isPositive ? 'positive' : 'negative'}`}>
-                      {isPositive ? <TrendingUp size={14} /> : <TrendingDown size={14} />}
+                      {isPositive ? <TrendingUp size={12} /> : <TrendingDown size={12} />}
                       <span>{isPositive ? '+' : ''}{dailyChange.toLocaleString('fr-FR', { minimumFractionDigits: 2 })}€</span>
                       <span>({isPositive ? '+' : ''}{dailyChangePercent.toFixed(2)}%)</span>
                     </div>
@@ -566,7 +566,7 @@ const Market = () => {
                         <span className="account-row-total">{pea.totalValue.toLocaleString('fr-FR', { minimumFractionDigits: 2 })}€</span>
                         <span className="account-row-liquidity">Dispo: {pea.liquidity.toLocaleString('fr-FR', { minimumFractionDigits: 2 })}€</span>
                       </div>
-                      <ChevronRight size={18} className="account-row-chevron" />
+                      <ChevronRight size={16} className="account-row-chevron" />
                     </div>
                   </div>
 
@@ -583,7 +583,7 @@ const Market = () => {
                         <span className="account-row-total">{compteTitres.totalValue.toLocaleString('fr-FR', { minimumFractionDigits: 2 })}€</span>
                         <span className="account-row-liquidity">Dispo: {compteTitres.liquidity.toLocaleString('fr-FR', { minimumFractionDigits: 2 })}€</span>
                       </div>
-                      <ChevronRight size={18} className="account-row-chevron" />
+                      <ChevronRight size={16} className="account-row-chevron" />
                     </div>
                   </div>
 
@@ -600,7 +600,7 @@ const Market = () => {
                         <span className="account-row-total">{assuranceViePortfolio.totalValue.toLocaleString('fr-FR', { minimumFractionDigits: 2 })}€</span>
                         <span className="account-row-liquidity">3 contrats</span>
                       </div>
-                      <ChevronRight size={18} className="account-row-chevron" />
+                      <ChevronRight size={16} className="account-row-chevron" />
                     </div>
                   </div>
                 </div>
