@@ -938,9 +938,15 @@
   background: var(--surface-card);
   border: 1px solid rgba(0, 139, 139, 0.12);
   border-radius: var(--radius-lg);
-  padding: 20px;
+  padding: 16px;
   margin-bottom: 24px;
   box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+
+.section-card.chart-section {
+  padding: 14px 10px;
+  overflow-x: hidden;
 }
 
 .section-header {
@@ -948,32 +954,40 @@
   justify-content: space-between;
   align-items: center;
   margin-bottom: 16px;
+  gap: 8px;
+  width: 100%;
+  box-sizing: border-box;
 }
 
 .section-header h3 {
-  font-size: 18px;
+  font-size: 16px;
   font-weight: 700;
   color: var(--text-primary);
+  flex-shrink: 0;
 }
 
 .timeframe-selector {
   display: flex;
-  gap: 4px;
+  gap: 3px;
   background: var(--surface-muted);
-  padding: 4px;
+  padding: 3px;
   border-radius: var(--radius-sm);
+  flex-shrink: 1;
+  min-width: 0;
 }
 
 .timeframe-btn {
-  padding: 8px 12px;
+  padding: 6px 8px;
   border: none;
   background: transparent;
   color: var(--text-muted);
-  font-size: 12px;
+  font-size: 10px;
   font-weight: 700;
-  border-radius: 8px;
+  border-radius: 6px;
   cursor: pointer;
   transition: all 0.2s ease;
+  white-space: nowrap;
+  flex: 0 0 auto;
 }
 
 .timeframe-btn.active {

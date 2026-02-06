@@ -110,7 +110,7 @@ const StockDetail = () => {
               ))}
             </div>
           </div>
-          <ChartMini />
+          <ChartMini timeframe={timeframe} />
         </div>
 
         <div className="stats-grid">

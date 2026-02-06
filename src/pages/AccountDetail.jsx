@@ -690,7 +690,7 @@ const AccountDetail = () => {
                 ))}
               </div>
             </div>
-            <ChartMini />
+            <ChartMini timeframe={timeframe} />
           </div>
 
           {/* Actions */}
@@ -949,7 +949,7 @@ const AccountDetail = () => {
                   ))}
                 </div>
               </div>
-              <ChartMini />
+              <ChartMini timeframe={timeframe} />
             </div>
           </div>
         ) : (
@@ -1008,7 +1008,7 @@ const AccountDetail = () => {
                   ))}
                 </div>
               </div>
-              <ChartMini />
+              <ChartMini timeframe={timeframe} />
             </div>
 
             {/* Historique des performances */}
@@ -1206,7 +1206,7 @@ const AccountDetail = () => {
               ))}
             </div>
           </div>
-          <ChartMini />
+          <ChartMini timeframe={timeframe} />
         </div>
 
         {/* Attribution d'actifs - Treemap */}

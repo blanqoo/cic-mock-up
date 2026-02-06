@@ -79,7 +79,7 @@ const Portfolio = () => {
               ))}
             </div>
           </div>
-          <ChartMini />
+          <ChartMini timeframe={timeframe} />
         </div>
 
         {/* Allocation */}

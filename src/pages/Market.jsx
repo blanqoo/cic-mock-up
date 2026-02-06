@@ -621,7 +621,7 @@ const Market = () => {
                       ))}
                     </div>
                   </div>
-                  <ChartMini />
+                  <ChartMini timeframe={timeframe} />
                 </div>
 
                 {/* Attribution d'actifs - Treemap */}
