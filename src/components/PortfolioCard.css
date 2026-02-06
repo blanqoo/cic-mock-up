@@ -1,0 +1,171 @@
+.portfolio-card {
+  position: relative;
+  border-radius: var(--radius-xl);
+  padding: 28px 24px;
+  margin-bottom: 24px;
+  overflow: hidden;
+  min-height: 180px;
+  box-shadow: var(--shadow-lg);
+}
+
+.portfolio-card-bg {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, #006B6B 0%, #008B8B 50%, #006B6B 100%);
+  z-index: 0;
+}
+
+.portfolio-card-bg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.1) 0%, transparent 50%);
+}
+
+.portfolio-card-content {
+  position: relative;
+  z-index: 2;
+}
+
+.portfolio-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.portfolio-label-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sparkle-icon {
+  color: var(--accent-gold);
+}
+
+.portfolio-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.8);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.portfolio-badge {
+  background: var(--gradient-gold);
+  color: var(--cic-navy);
+  font-size: 10px;
+  font-weight: 800;
+  padding: 4px 10px;
+  border-radius: 20px;
+  letter-spacing: 1px;
+}
+
+.portfolio-value-wrapper {
+  display: flex;
+  align-items: flex-start;
+  gap: 4px;
+  margin-bottom: 20px;
+}
+
+.portfolio-currency {
+  font-size: 24px;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.7);
+  margin-top: 8px;
+}
+
+.portfolio-value {
+  font-size: 44px;
+  font-weight: 800;
+  color: #FFFFFF;
+  letter-spacing: -2px;
+  line-height: 1;
+  text-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.portfolio-stats {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.portfolio-change {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: var(--radius-md);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.portfolio-change.positive {
+  background: rgba(0, 184, 148, 0.25);
+  color: #00E6B8;
+}
+
+.portfolio-change.negative {
+  background: rgba(255, 107, 107, 0.25);
+  color: #FF8A8A;
+}
+
+.change-icon-wrapper {
+  display: flex;
+  align-items: center;
+}
+
+.change-amount {
+  font-weight: 700;
+}
+
+.change-percent {
+  font-weight: 600;
+  opacity: 0.9;
+}
+
+.change-period {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.6);
+  font-weight: 500;
+}
+
+/* Decorative elements */
+.portfolio-decoration {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.deco-circle {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.deco-1 {
+  width: 200px;
+  height: 200px;
+  right: -50px;
+  top: -80px;
+}
+
+.deco-2 {
+  width: 150px;
+  height: 150px;
+  right: -30px;
+  bottom: -60px;
+  border-color: rgba(212, 160, 18, 0.2);
+}
+
+.deco-line {
+  position: absolute;
+  width: 100px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, rgba(212, 160, 18, 0.4), transparent);
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+}

@@ -1,0 +1,804 @@
+.transfer-page {
+  min-height: 100vh;
+  background: var(--surface-bg);
+}
+
+.transfer-content {
+  padding: 16px 20px 40px;
+}
+
+/* Step Header */
+.transfer-step-header {
+  margin-bottom: 24px;
+}
+
+.step-number {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  color: #006B6B;
+  background: rgba(0, 107, 107, 0.1);
+  padding: 4px 10px;
+  border-radius: 12px;
+  margin-bottom: 8px;
+}
+
+.step-number.wero {
+  background: linear-gradient(135deg, #6C5CE7 0%, #A29BFE 100%);
+  color: #FFFFFF;
+}
+
+.transfer-step-header h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.step-subtitle {
+  font-size: 14px;
+  color: var(--text-muted);
+  margin-top: 6px;
+}
+
+/* Transfer Types Selection */
+.transfer-types {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.transfer-type-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  background: var(--surface-card);
+  border: 1px solid rgba(0, 107, 107, 0.1);
+  border-radius: 16px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.transfer-type-card:hover {
+  border-color: #006B6B;
+  background: rgba(0, 107, 107, 0.03);
+  transform: translateX(4px);
+}
+
+.transfer-type-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #006B6B 0%, #008B8B 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #FFFFFF;
+  flex-shrink: 0;
+}
+
+.transfer-type-info {
+  flex: 1;
+}
+
+.transfer-type-title-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.transfer-type-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.type-badge {
+  font-size: 10px;
+  font-weight: 700;
+  color: #FFFFFF;
+  background: linear-gradient(135deg, #00B894 0%, #00D9A3 100%);
+  padding: 3px 8px;
+  border-radius: 8px;
+  text-transform: uppercase;
+}
+
+.transfer-type-desc {
+  display: block;
+  font-size: 13px;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.transfer-type-delay {
+  display: block;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.transfer-type-chevron {
+  color: var(--text-muted);
+}
+
+/* Account Selection */
+.accounts-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.account-select-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  background: var(--surface-card);
+  border: 2px solid transparent;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.account-select-card:hover {
+  border-color: rgba(0, 107, 107, 0.2);
+}
+
+.account-select-card.selected {
+  border-color: #006B6B;
+  background: rgba(0, 107, 107, 0.05);
+}
+
+.account-select-name {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.account-select-iban {
+  display: block;
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.account-select-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.account-select-balance {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.check-icon {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #006B6B;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Beneficiary Search */
+.search-benef {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  background: var(--surface-card);
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+
+.search-benef svg {
+  color: var(--text-muted);
+}
+
+.search-benef input {
+  flex: 1;
+  border: none;
+  background: none;
+  font-size: 15px;
+  color: var(--text-primary);
+  outline: none;
+}
+
+.search-benef input::placeholder {
+  color: var(--text-muted);
+}
+
+.add-benef-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 14px;
+  background: none;
+  border: 2px dashed rgba(0, 107, 107, 0.3);
+  border-radius: 12px;
+  color: #006B6B;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 24px;
+  transition: all 0.2s;
+}
+
+.add-benef-btn:hover {
+  background: rgba(0, 107, 107, 0.05);
+  border-color: #006B6B;
+}
+
+/* Sections */
+.recent-section,
+.all-benef-section {
+  margin-bottom: 20px;
+}
+
+.recent-section h3,
+.all-benef-section h3 {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 12px;
+}
+
+.recent-benef-list,
+.benef-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.benef-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px;
+  background: var(--surface-card);
+  border: 2px solid transparent;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.benef-card:hover {
+  border-color: rgba(0, 107, 107, 0.2);
+}
+
+.benef-card.selected {
+  border-color: #006B6B;
+  background: rgba(0, 107, 107, 0.05);
+}
+
+.benef-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--surface-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-secondary);
+}
+
+.benef-info {
+  flex: 1;
+}
+
+.benef-name {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.benef-iban {
+  display: block;
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+/* Amount Section */
+.transfer-summary-mini {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 16px;
+  background: var(--surface-card);
+  border-radius: 12px;
+  margin-bottom: 32px;
+}
+
+.summary-item {
+  text-align: center;
+}
+
+.summary-label {
+  display: block;
+  font-size: 11px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.summary-value {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-top: 4px;
+}
+
+.summary-arrow {
+  color: #006B6B;
+}
+
+.amount-input-section {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.amount-input-wrapper-large {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.amount-input-large {
+  width: 180px;
+  font-size: 48px;
+  font-weight: 700;
+  text-align: right;
+  border: none;
+  background: none;
+  color: var(--text-primary);
+  outline: none;
+}
+
+.amount-input-large::placeholder {
+  color: var(--text-muted);
+}
+
+.amount-currency-large {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.available-balance {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.quick-amounts-large {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.quick-amounts-large button {
+  padding: 10px 20px;
+  background: var(--surface-card);
+  border: 1px solid rgba(0, 107, 107, 0.15);
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #006B6B;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.quick-amounts-large button:hover {
+  background: rgba(0, 107, 107, 0.08);
+}
+
+/* Transfer Options */
+.transfer-options {
+  margin-bottom: 24px;
+}
+
+.transfer-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  background: var(--surface-card);
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.transfer-option svg:first-child {
+  color: #006B6B;
+}
+
+.transfer-option span {
+  flex: 1;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.transfer-option svg:last-child {
+  color: var(--text-muted);
+}
+
+/* Buttons */
+.transfer-next-btn,
+.transfer-confirm-btn {
+  width: 100%;
+  padding: 16px;
+  background: linear-gradient(135deg, #006B6B 0%, #008B8B 100%);
+  border: none;
+  border-radius: 14px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #FFFFFF;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.transfer-next-btn:disabled,
+.transfer-confirm-btn:disabled {
+  background: var(--surface-muted);
+  color: var(--text-muted);
+  cursor: not-allowed;
+}
+
+.transfer-next-btn:not(:disabled):hover,
+.transfer-confirm-btn:not(:disabled):hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 107, 107, 0.3);
+}
+
+/* Success */
+.transfer-success {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.success-icon {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #00B894 0%, #00D9A3 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #FFFFFF;
+  margin: 0 auto 24px;
+}
+
+.transfer-success h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.success-amount {
+  font-size: 36px;
+  font-weight: 800;
+  color: #006B6B;
+  margin-bottom: 8px;
+}
+
+.success-details {
+  font-size: 14px;
+  color: var(--text-muted);
+  margin-bottom: 40px;
+}
+
+.back-home-btn {
+  padding: 16px 40px;
+  background: var(--surface-card);
+  border: 1px solid rgba(0, 107, 107, 0.15);
+  border-radius: 14px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #006B6B;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.back-home-btn:hover {
+  background: rgba(0, 107, 107, 0.08);
+}
+
+/* Recent Transfers */
+.recent-transfers {
+  margin-top: 32px;
+}
+
+.recent-transfers h3 {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 12px;
+}
+
+.recent-transfer-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  background: var(--surface-card);
+  border-radius: 12px;
+  margin-bottom: 8px;
+}
+
+.recent-transfer-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: rgba(0, 107, 107, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #006B6B;
+}
+
+.recent-transfer-info {
+  flex: 1;
+}
+
+.recent-transfer-to {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.recent-transfer-date {
+  display: block;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.recent-transfer-amount {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+/* Wero Styles */
+.wero-input-section {
+  margin-bottom: 32px;
+}
+
+.phone-input-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 20px;
+  background: var(--surface-card);
+  border: 2px solid rgba(108, 92, 231, 0.2);
+  border-radius: 14px;
+  margin-bottom: 12px;
+}
+
+.phone-prefix {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.phone-input {
+  flex: 1;
+  border: none;
+  background: none;
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-primary);
+  outline: none;
+  letter-spacing: 2px;
+}
+
+.phone-input::placeholder {
+  color: var(--text-muted);
+}
+
+.wero-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #6C5CE7;
+  padding: 12px 16px;
+  background: rgba(108, 92, 231, 0.08);
+  border-radius: 10px;
+}
+
+.wero-contacts {
+  margin-bottom: 24px;
+}
+
+.wero-contacts h3 {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 12px;
+}
+
+.wero-contact-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px;
+  background: var(--surface-card);
+  border-radius: 12px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.wero-contact-item:hover {
+  background: var(--surface-muted);
+}
+
+.wero-contact-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #6C5CE7 0%, #A29BFE 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #FFFFFF;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.wero-contact-name {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.wero-contact-phone {
+  display: block;
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.transfer-next-btn.wero,
+.transfer-confirm-btn.wero {
+  background: linear-gradient(135deg, #6C5CE7 0%, #A29BFE 100%);
+}
+
+.transfer-next-btn.wero:not(:disabled):hover,
+.transfer-confirm-btn.wero:not(:disabled):hover {
+  box-shadow: 0 8px 24px rgba(108, 92, 231, 0.35);
+}
+
+.wero-instant-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px;
+  background: rgba(108, 92, 231, 0.1);
+  border-radius: 10px;
+  margin-bottom: 20px;
+  color: #6C5CE7;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Recurring Transfer Styles */
+.frequency-options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.frequency-option {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px;
+  background: var(--surface-card);
+  border: 2px solid transparent;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.frequency-option:hover {
+  border-color: rgba(0, 107, 107, 0.2);
+}
+
+.frequency-option.selected {
+  border-color: #006B6B;
+  background: rgba(0, 107, 107, 0.05);
+}
+
+.frequency-radio {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 2px solid var(--text-muted);
+  transition: all 0.2s;
+}
+
+.frequency-option.selected .frequency-radio {
+  border-color: #006B6B;
+  border-width: 6px;
+}
+
+.frequency-label {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.frequency-desc {
+  display: block;
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.date-selection {
+  margin-bottom: 24px;
+}
+
+.date-selection h4 {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 10px;
+}
+
+.date-input-wrapper {
+  background: var(--surface-card);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.date-input {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  background: none;
+  font-size: 16px;
+  color: var(--text-primary);
+  outline: none;
+}
+
+/* Success States */
+.success-icon.wero {
+  background: linear-gradient(135deg, #6C5CE7 0%, #A29BFE 100%);
+}
+
+.wero-success-info,
+.recurring-success-info {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 32px;
+}

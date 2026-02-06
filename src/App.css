@@ -1,0 +1,29 @@
+.app {
+  min-height: 100vh;
+  max-width: 100vw;
+  overflow-x: hidden;
+  background: var(--surface-bg);
+  padding-bottom: 90px;
+}
+
+.app.no-bottom-nav {
+  padding-bottom: 0;
+}
+
+@media (max-width: 768px) {
+  .app {
+    padding-bottom: calc(90px + var(--safe-area-bottom));
+  }
+  
+  .app.no-bottom-nav {
+    padding-bottom: 0;
+  }
+}
+
+@media (min-width: 769px) {
+  .app {
+    max-width: 430px;
+    margin: 0 auto;
+    position: relative;
+  }
+}
